@@ -1,7 +1,7 @@
 set dotenv-load
 
 work day part:
-    cargo watch -w {{ day }} -x "check -p {{ day }}" -s "just test {{ day }} {{ part }}" -s "just lint {{ day }}" -s "cargo run -p {{ day }} --bin {{ part }}"
+    cargo watch -w {{ day }} -x "check -p {{ day }}" -s "just test {{ day }} {{ part }}" -s "just lint {{ day }}" -s "cargo run --release -p {{ day }} --bin {{ part }}"
 
 lint day:
     cargo clippy -p {{ day }}
