@@ -13,7 +13,7 @@ bench-all:
     cargo bench -q > benchmarks.txt
 
 bench day part:
-    cargo bench --bench {{ day }}-bench {{ part }} >> {{ day }}.bench.text
+    cargo bench --bench {{ day }}-bench {{ part }}
 
 create day:
     cargo generate --path ./daily-template --name {{ day }}

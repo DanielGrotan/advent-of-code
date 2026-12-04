@@ -1,5 +1,7 @@
 use std::collections::HashSet;
 
+use rayon::prelude::*;
+
 #[tracing::instrument]
 pub fn process(input: &str) -> miette::Result<String> {
     let points: Vec<(i64, i64)> = input
@@ -16,7 +18,7 @@ pub fn process(input: &str) -> miette::Result<String> {
     let point_set: HashSet<_> = points.iter().copied().collect();
 
     let squares: usize = points
-        .iter()
+        .par_iter()
         .enumerate()
         .map(|(i, &a)| {
             points[i + 1..]
