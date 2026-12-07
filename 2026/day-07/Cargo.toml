@@ -9,6 +9,7 @@ nom.workspace = true
 tracing.workspace = true
 tracing-subscriber.workspace = true
 miette.workspace = true
+z3 = "0.25.0"
 
 [dev-dependencies]
 divan.workspace = true
