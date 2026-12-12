@@ -1,0 +1,19 @@
+# General
+input.txt
+
+# Rust
+target/
+
+# Zig
+zig-out/
+.zig-cache/
+
+# C++
+.cache/
+build/
+
+# OCaml
+_build/
+
+# Swift
+.build/
